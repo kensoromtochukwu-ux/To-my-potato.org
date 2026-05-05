@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            max-width: 500px;
+        }
+
+        h1 {
+            color: #ff4b5c;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            background-color: #ff4b5c;
+            color: white;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #e63946;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>I'm Really Sweet heart ❤️</h1>
+
+        <p id="message">
+            I know I you feel hurt potatto am sorry bout that
+            you cried for me
+            honestly am angry with my self cause am dont deserve such
+            I had no right to make my darling cry 
+            am so sorry even though am cluless about ways to react to cetain things
+            but when it comes to you i just feel free
+            yoour the only on thats truely made me to at peace
+            and i know i deserve elodies justice 
+            darling am sorry 
+            will you be with me, id never let go this time no matter my condition
+            i just pray for a very long life.
+            You mean a lot to me, and I hope you can forgive me.
+        </p>
+
+        <button onclick="changeMessage()">Click if you forgive me</button>
+    </div>
+
+    <script>
+        function changeMessage() {
+            document.getElementById("message").innerHTML =
+                "Will you for giving me another chance 💖 Darline despite my conditions you still stayed by my side, deaar i love you.";
+        }
+    </script>
+
+</body>
+<h2>Potato 😓 am sorry please</h2>
+</p>
+</html>
